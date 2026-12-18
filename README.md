@@ -1,3 +1,5 @@
+![logo](https://github.com/Inferno-721/Inferno-721/blob/main/black.jpg)
+
 # Shubham Joshi
 
 Applied AI engineer. I build LLM systems that hold up in front of real users:
